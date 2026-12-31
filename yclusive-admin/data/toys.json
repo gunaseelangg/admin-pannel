@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Logic puzzles",
+    "category": "logical_reasoning",
+    "description": "Practice recognizing rules and drawing conclusions.",
+    "ageRange": "3–15",
+    "status": "active"
+  },
+  {
+    "id": 2,
+    "name": "Number games",
+    "category": "mathematical_numerical",
+    "description": "Explore counting and number relationships.",
+    "ageRange": "3–15",
+    "status": "active"
+  },
+  {
+    "id": 3,
+    "name": "Building blocks",
+    "category": "spatial_creative",
+    "description": "Build and compare shapes in three dimensions.",
+    "ageRange": "3–15",
+    "status": "active"
+  },
+  {
+    "id": 4,
+    "name": "Word games",
+    "category": "language_communication",
+    "description": "Practice vocabulary and language connections.",
+    "ageRange": "3–15",
+    "status": "active"
+  },
+  {
+    "id": 5,
+    "name": "Memory matching games",
+    "category": "memory_attention_strategy",
+    "description": "Practice remembering and matching patterns.",
+    "ageRange": "3–15",
+    "status": "active"
+  }
+]

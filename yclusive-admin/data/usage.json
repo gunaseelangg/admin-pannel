@@ -1,0 +1,13 @@
+{
+  "note": "Illustrative reporting summary only",
+  "period": "June 2026",
+  "metrics": {
+    "Database size": "Unavailable",
+    "File storage": "Unavailable",
+    "Data transfer": "Unavailable",
+    "API requests": "Unavailable",
+    "Monthly active users": "Unavailable",
+    "Edge Function calls": "Unavailable",
+    "Realtime messages": "Unavailable"
+  }
+}
